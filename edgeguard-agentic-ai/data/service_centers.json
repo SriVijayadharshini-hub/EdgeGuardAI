@@ -1,0 +1,27 @@
+[
+    {
+        "service_center": "ABC Motors",
+        "city": "Chennai",
+        "available_slots": [
+            "2026-01-10 10:00 AM",
+            "2026-01-10 02:00 PM",
+            "2026-01-11 11:00 AM"
+        ]
+    },
+    {
+        "service_center": "XYZ Auto Care",
+        "city": "Coimbatore",
+        "available_slots": [
+            "2026-01-10 09:30 AM",
+            "2026-01-12 03:00 PM"
+        ]
+    },
+    {
+        "service_center": "Prime Service Hub",
+        "city": "Bangalore",
+        "available_slots": [
+            "2026-01-11 09:00 AM",
+            "2026-01-13 11:30 AM"
+        ]
+    }
+]

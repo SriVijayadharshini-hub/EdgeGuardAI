@@ -1,0 +1,7 @@
+{
+    "vehicle_id":"CAR001",
+    "prediction":"Cooling Pump Failure",
+    "confidence":94,
+    "health_score":71,
+    "remaining_life":"4 Days"
+}
